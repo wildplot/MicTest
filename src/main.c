@@ -3,10 +3,10 @@
 
 // configuration
 const struct i2c_microphone_config config = {
-  .i2c = i2c1, 
+  .i2c = i2c1,
   .i2c_addr = 0x48,
-  .i2c_sda = 2, // For the XAIO ESP32 SDA/SCL header: GPIO 4/5, I2C1
-  .i2c_scl = 3, // For challenger RP2040 SDA/SCL header: GPIO 2/3, I2C1
+  .i2c_sda = 6, // For the XAIO RP2040 SDA/SCL header: GPIO 6/7, I2C1 see: https://wiki.seeedstudio.com/XIAO-RP2040/
+  .i2c_scl = 7, // For the Challenger RP2040 SDA/SCL header: GPIO 2/3, I2C1
   .sample_rate = 860,
   .sample_buffer_size = 1,
 };
